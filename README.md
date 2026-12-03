@@ -4,7 +4,7 @@
 ![banner](https://www.stweb.tv/Banner.png) -->
 
 # Pablo Granate
-### Full Stack Developer · BasquetPass 🏀
+### Full Stack Developer · Streamweb
 
 *Construyo las herramientas que mantienen el básquet argentino en pantalla.*
 
