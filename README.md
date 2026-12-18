@@ -6,10 +6,9 @@
 # Pablo Granate
 ### Full Stack Developer · Streamweb
 
-*Construyo las herramientas que mantienen el básquet argentino en pantalla.*
+*Construyo las herramientas .*
 
 </div>
-fi
 ---
 
 ### 🛠 Stack
